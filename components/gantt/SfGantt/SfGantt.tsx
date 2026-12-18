@@ -14,7 +14,6 @@ import {
 import { closest } from "@syncfusion/ej2-base" 
 import * as React from "react";
 import { ISfGantt } from './types';
-import "./styles/theme.css";
 
 /**
  * Represents the SfGanttComponent component.

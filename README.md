@@ -23,7 +23,6 @@ The Syncfusion PowerApps Code components library includes the following componen
 |----------------|---------------|-------------|-------------------|--------------|-------------|
 | [DataGrid](components/grids) `Preview` | 🔗 [link](./docs/grids/) | ✅ | ✅ | ✅ | ⬜ |
 | [Pivot Table](components/pivotview) `Preview` | 🔗 [link](./docs/pivotview/) | ✅ | ✅ | ✅ | ✅ |
-| [Spreadsheet](components/spreadsheet) `Preview` | 🔗 [link](./docs/spreadsheet/) | ✅ | ⬜ | ✅ | ⬜ |
 | [Tree Grid](components/treegrid) `Preview` | 🔗 [link](./docs/treegrid/) | ✅ | ✅ | ✅ | ✅ |
 
 ### File Viewers & Editors

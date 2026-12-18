@@ -14,7 +14,7 @@
     "activate-license": " cd ../../ && npx syncfusion-license activate \"../../syncfusion-license.txt\""
   },
   "dependencies": {
-    "@syncfusion/ej2-react-charts": "^35.1.37",
+    "@syncfusion/ej2-react-charts": "^36.1.28",
     "react": "16.8.6",
     "react-dom": "16.8.6"
   },

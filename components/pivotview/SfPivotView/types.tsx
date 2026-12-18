@@ -1,5 +1,4 @@
-import { ChartSeriesType, GroupingBarSettingsModel, IDataOptions, View } from "@syncfusion/ej2-react-pivotview";
-import { ChartSettings } from "@syncfusion/ej2-pivotview/src/pivotview/model/chartsettings";
+import { IDataOptions } from "@syncfusion/ej2-react-pivotview";
 
 /**
  * Specifies PivotView property interface.  
@@ -9,18 +8,6 @@ export interface ISfPivotView {
   pivotViewConfig: string | undefined;
   width: string | number;
   height: string | number;
-  chartType: ChartSeriesType;
-  displayOptions: View | undefined;
-  showFieldList: boolean;
-  allowDeferLayoutUpdate: boolean;
-  enableFieldSearching: boolean;
-  showValuesButton: boolean;
-  allowDrillThrough: boolean;
-  enableValueSorting: boolean;
-  enableRtl: boolean;
-  showGroupingBar: boolean;
-  showToolbar: boolean;
-  showTooltip: boolean;
   isTestHarness: boolean;
   handleEventAction: (eventArgs: any, customErrorMessage?: string) => void;
 }
@@ -29,9 +16,7 @@ export interface ISfPivotView {
  * Represents the configuration options for the PivotView component.
  */
 export interface IPivotViewConfig {
-  chartSettings: ChartSettings;
   dataSourceSettings: IDataOptions;
-  groupingBarSettings: GroupingBarSettingsModel;
 }
 
 /**
