@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest>
-  <control namespace="Syncfusion" constructor="SfGantt" version="35.1.37" display-name-key="SfGantt" description-key="SfGantt_Desc_Key" control-type="virtual">
+  <control namespace="Syncfusion" constructor="SfGantt" version="36.1.28" display-name-key="SfGantt" description-key="SfGantt_Desc_Key" control-type="virtual">
     <!--external-service-usage node declares whether this 3rd party PCF control is using external service or not, if yes, this control will be considered as premium and please also add the external domain it is using.
     If it is not using any external service, please set the enabled="false" and DO NOT add any domain below. The "enabled" will be false by default.
     Example1:
@@ -65,6 +65,7 @@
       <code path="index.ts" order="1" />
       <platform-library name="React" version="16.8.6" />
       <resx path="strings/SfGantt.1033.resx" version="1.0.0" />
+      <css path="styles/theme.css" order="1" />
     </resources>
     <!-- UNCOMMENT TO ENABLE THE SPECIFIED API
     <feature-usage>

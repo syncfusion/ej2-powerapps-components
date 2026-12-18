@@ -1,5 +1,15 @@
 # Changelog
 
+## v36.1.28 (December 18, 2026)
+
+### Improvements
+
+- Updated all Syncfusion PowerApps code components to **v36.1.28**.
+
+### Breaking Changes
+
+- The `Spreadsheet` PowerApps code component has been temporarily removed, and certain `Pivot Table` features have been disabled due to bundle size limitations. These will be reintroduced in a future release after bundle size optimizations.
+
 ## v35.1.37 (September 29, 2026)
 
 ### Improvements

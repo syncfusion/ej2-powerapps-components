@@ -14,8 +14,8 @@
     "activate-license": " cd ../../ && npx syncfusion-license activate \"../../syncfusion-license.txt\""
   },
   "dependencies": {
-    "@syncfusion/ej2-react-pivotview": "^35.1.37",
-    "@syncfusion/ej2-fluent2-theme": "^35.1.37",
+    "@syncfusion/ej2-react-pivotview": "^36.1.28",
+    "@syncfusion/ej2-fluent2-theme": "^36.1.28",
     "react": "16.8.6",
     "react-dom": "16.8.6"
   },

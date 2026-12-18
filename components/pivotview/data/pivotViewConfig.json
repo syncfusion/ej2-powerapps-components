@@ -1,20 +1,8 @@
 {
-  "chartSettings": {
-    "primaryXAxis": { "title": "Country/Products" },
-    "primaryYAxis": { "title": "Sum of Units Sold" }
-  },
   "dataSourceSettings": {
       "columns": [{ "name": "Year" }, { "name": "Quarter" }],
       "values": [{ "name": "Sold", "caption": "Units Sold" }, { "name": "Amount", "caption": "Sold Amount" }],
       "rows": [{ "name": "Country", "expandAll": true }, { "name": "Products", "expandAll": true }],
       "formatSettings": [{ "name": "Amount", "format": "C0" }]
-  },
-  "groupingBarSettings": {
-    "allowDragAndDrop": true,
-    "showFieldsPanel": false,
-    "showFilterIcon": true,
-    "showRemoveIcon": true,
-    "showSortIcon": true,
-    "showValueTypeIcon": true
   }
 }
