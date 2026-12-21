@@ -47,18 +47,6 @@ export class SfPivotView implements ComponentFramework.ReactControl<IInputs, IOu
         width: allocatedWidth > 0 ? allocatedWidth + "px" : "auto",
         height: allocatedHeight > 0 ? allocatedHeight + "px" : "auto",
         pivotViewConfig: this.validateStringProperty(context.parameters?.PivotViewConfig),
-        chartType: context.parameters?.ChartType?.raw,
-        displayOptions: context.parameters?.DisplayOptions?.raw,
-        showFieldList: this.validateBooleanProperty(context.parameters?.ShowFieldsList),
-        allowDeferLayoutUpdate: this.validateBooleanProperty(context.parameters?.AllowDeferLayoutUpdate),
-        allowDrillThrough: this.validateBooleanProperty(context.parameters?.AllowDrillThrough),
-        enableFieldSearching: this.validateBooleanProperty(context.parameters?.EnableFieldSearching),
-        enableRtl: this.context.userSettings.isRTL ?? false,
-        enableValueSorting: this.validateBooleanProperty(context.parameters?.EnableValueSorting),
-        showGroupingBar: this.validateBooleanProperty(context.parameters?.ShowGroupingbar),
-        showToolbar: this.validateBooleanProperty(context.parameters?.ShowToolbar),
-        showTooltip: this.validateBooleanProperty(context.parameters?.ShowTooltip),
-        showValuesButton: this.validateBooleanProperty(context.parameters?.ShowValuesbutton),
         isTestHarness: this.isTestHarness,
         handleEventAction: this.handleEventAction
       };

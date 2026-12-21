@@ -4,7 +4,7 @@
     "solutionName": "SyncfusionPowerAppsComponents",
     "publisherName": "Syncfusion",
     "publisherPrefix": "Sf",
-    "solutionVersion": "35.1.37",
+    "solutionVersion": "36.1.28",
     "includeComponents": ["Add your component folder name here to include"],
     "excludeComponents": ["Add your component folder name here to exclude"],
     "publishManagedSolution": true

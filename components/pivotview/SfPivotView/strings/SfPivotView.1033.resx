@@ -124,7 +124,7 @@
 
   <!-- PivotView Control properties -->
   <data name="SfPivotView" xml:space="preserve">
-    <value>SfPivotView (35.1.37) Preview</value>
+    <value>SfPivotView (36.1.28) Preview</value>
   </data>
   <data name="SfPivotView_Desc_Key" xml:space="preserve">
     <value>The EJ2 PowerApps Pivot View Component provides interactive tables with rows, columns, and values that can be dynamically adjusted, offering powerful insights through data aggregation and visualization. This component supports features like filtering, sorting, conditional formatting, and drill-down capabilities, making it an essential tool for data analysis within PowerApps.</value>
@@ -151,73 +151,6 @@
     </value>
   </data>
 
-  <!-- PivotView Property -->
-  <data name="ShowFieldsList" xml:space="preserve">
-    <value>Show FieldsList</value>
-  </data>
-  <data name="ShowFieldsList_Desc_Key" xml:space="preserve">
-    <value>Allows built-in popup field list to be enabled in the pivot table UI.</value>
-  </data>
-  <data name="AllowDeferLayoutUpdate" xml:space="preserve">
-    <value>Allow DeferLayoutUpdate</value>
-  </data>
-  <data name="AllowDeferLayoutUpdate_Desc_Key" xml:space="preserve">
-    <value>Allows the pivot table component to be updated only on demand</value>
-  </data>
-  <data name="EnableFieldSearching" xml:space="preserve">
-    <value>Enable FieldSearching</value>
-  </data>
-  <data name="EnableFieldSearching_Desc_Key" xml:space="preserve">
-    <value>It enables the search option in the field list UI, which can be used to search specific fields at runtime.</value>
-  </data>
-  <data name="ShowValuesbutton" xml:space="preserve">
-    <value>Show Valuesbutton</value>
-  </data>
-  <data name="ShowValuesbutton_Desc_Key" xml:space="preserve">
-    <value>Allows you to create a pivot button with “Values” as a caption used to display in the grouping bar and field list UI.</value>
-  </data>
-  <data name="AllowDrillThrough" xml:space="preserve">
-    <value>Allow DrillThrough</value>
-  </data>
-  <data name="AllowDrillThrough_Desc_Key" xml:space="preserve">
-    <value>Allows to view the underlying raw data of a summarized cell in the pivot table.</value>
-  </data>
-  <data name="EnableValueSorting" xml:space="preserve">
-    <value>Enable ValueSorting</value>
-  </data>
-  <data name="EnableValueSorting_Desc_Key" xml:space="preserve">
-    <value>Allows you to sort individual value field and its aggregated values either in row or column axis to ascending or descending order.</value>
-  </data>
-  <data name="ShowGroupingbar" xml:space="preserve">
-    <value>Show Groupingbar</value>
-  </data>
-  <data name="ShowGroupingbar_Desc_Key" xml:space="preserve">
-    <value>Allows you to show the grouping bar UI in the pivot table that automatically populates fields from the bound report.</value>
-  </data>
-  <data name="ShowToolbar" xml:space="preserve">
-    <value>Show Toolbar</value>
-  </data>
-  <data name="ShowToolbar_Desc_Key" xml:space="preserve">
-    <value>Allows you to show the toolbar UI that holds built-in toolbar options.</value>
-  </data>
-  <data name="ShowTooltip" xml:space="preserve">
-    <value>Show Tooltip</value>
-  </data>
-  <data name="ShowTooltip_Desc_Key" xml:space="preserve">
-    <value>Allows you to display the tooltip to the value cells either by mouse hovering or by touch in the pivot table.</value>
-  </data>
-  <data name="DisplayOptions" xml:space="preserve">
-    <value>Display Options</value>
-  </data>
-  <data name="DisplayOptions_Desc_Key" xml:space="preserve">
-    <value>Allows you to choose the view port as either pivot table or pivot chart or both table and chart.</value>
-  </data>
-  <data name="ChartType" xml:space="preserve">
-    <value>Chart Type</value>
-  </data>
-  <data name="ChartType_Desc_Key" xml:space="preserve">
-    <value>Defines the chart type for the Pivot Chart. It will be applied type in chartSeries property.</value>
-  </data>
   <data name="Height" xml:space="preserve">
     <value>Height</value>
   </data>

@@ -1,17 +1,9 @@
 import { isNullOrUndefined } from "@syncfusion/ej2-base";
 import {
-  PivotViewComponent,
-  GroupingBar,
-  FieldList,
-  Inject,
-  Toolbar,
-  ToolbarItems,
-  PivotChart
+  PivotViewComponent
 } from '@syncfusion/ej2-react-pivotview';
 import * as React from "react";
 import { ISfPivotView, IPivotViewConfig, Record } from './types';
-import { ChartSettings } from "@syncfusion/ej2-pivotview/src/pivotview/model/chartsettings";
-import { PivotZoomSettingsModel } from "@syncfusion/ej2-pivotview/src/pivotview/model/chartsettings-model";
 
 /**
  * Represents the SfPivotViewComponent component.
@@ -23,7 +15,6 @@ export const SfPivotViewComponent: React.FC<ISfPivotView> = React.memo((props: I
   const pivotViewRef = React.useRef<PivotViewComponent>(null);
   const [pivotViewData, setPivotViewData] = React.useState<Record[]>([]);
   const [configJSON, setConfigJSON] = React.useState<IPivotViewConfig>();
-  const toolbarOption: ToolbarItems[] = ['Grid', 'Chart', 'SubTotal', 'GrandTotal', 'FieldList'];
 
   React.useEffect(() => {
     if (!props.dataSource || props.dataSource.loading) return;
@@ -107,48 +98,9 @@ export const SfPivotViewComponent: React.FC<ISfPivotView> = React.memo((props: I
           rows: configJSON?.dataSourceSettings?.rows,
           formatSettings: configJSON?.dataSourceSettings?.formatSettings
         }}
-        showFieldList={props.showFieldList}
-        allowDeferLayoutUpdate={props.allowDeferLayoutUpdate}
-        allowDrillThrough={props.allowDrillThrough}
-        enableFieldSearching={props.enableFieldSearching}
-        enableRtl={props.enableRtl}
-        enableValueSorting={props.enableValueSorting}
-        showGroupingBar={props.showGroupingBar}
-        showToolbar={props.showToolbar}
-        showTooltip={props.showTooltip}
-        showValuesButton={props.showValuesButton}
         dataBound={trend.bind(this)}
-        chartSettings={{
-          chartSeries: { type: props.chartType },
-          primaryXAxis: { title: configJSON?.chartSettings?.primaryXAxis?.title },
-          primaryYAxis: { title: configJSON?.chartSettings?.primaryYAxis?.title },
-          zoomSettings: {
-            enableSelectionZooming: false,
-            toolbarItems: []
-          } as PivotZoomSettingsModel
-        } as ChartSettings}
-        displayOption={{
-          view: props.displayOptions
-        }}
-        toolbar={toolbarOption}
-        groupingBarSettings={props.showGroupingBar ? {
-          allowDragAndDrop: configJSON?.groupingBarSettings?.allowDragAndDrop,
-          showFieldsPanel: configJSON?.groupingBarSettings?.showFieldsPanel,
-          showFilterIcon: configJSON?.groupingBarSettings?.showFilterIcon,
-          showRemoveIcon: configJSON?.groupingBarSettings?.showRemoveIcon,
-          showSortIcon: configJSON?.groupingBarSettings?.showSortIcon,
-          showValueTypeIcon: configJSON?.groupingBarSettings?.showValueTypeIcon
-        } : undefined}
         gridSettings={{ columnWidth: 140 }}
       >
-        <Inject
-          services={[
-            GroupingBar,
-            FieldList,
-            Toolbar,
-            PivotChart
-          ]}
-        />
       </PivotViewComponent>
     </div>
   );
@@ -157,7 +109,5 @@ export const SfPivotViewComponent: React.FC<ISfPivotView> = React.memo((props: I
 SfPivotViewComponent.displayName = "SfPivotViewComponent";
 
 const defaultPivotViewConfig: IPivotViewConfig = {
-  chartSettings: {} as ChartSettings,
-  dataSourceSettings: {},
-  groupingBarSettings: {}
+  dataSourceSettings: {}
 };
